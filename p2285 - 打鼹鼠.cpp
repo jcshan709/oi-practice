@@ -1,9 +1,7 @@
 // https://www.luogu.com.cn/problem/P2285
 
 #include <iostream>
-#include <cstring>
 #include <utility>
-#include <queue>
 using namespace std;
 using T = pair<int, int>;
 

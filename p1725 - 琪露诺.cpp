@@ -2,7 +2,7 @@
 
 #include <iostream>
 #include <utility>
-#include <queue>
+#include <deque>
 using namespace std;
 constexpr int N = 2e5 + 7;
 
