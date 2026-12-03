@@ -6,12 +6,12 @@ using namespace std;
 
 constexpr int N = 23, M = N * (N - 1) + 3;
 int f[N], bomb[N], n, nx[M], hd[N], to[N], s[N];
-int& cnt = hd[0];
+int& tot = hd[0];
 
 inline void add_edge(int u, int v) {
-    nx[++cnt] = hd[u];
-    hd[u] = cnt;
-    to[cnt] = v;
+    nx[++tot] = hd[u];
+    hd[u] = tot;
+    to[tot] = v;
 }
 
 int dp(int pos);

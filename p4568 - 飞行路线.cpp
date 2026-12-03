@@ -7,13 +7,13 @@
 using namespace std;
 
 constexpr int N = 10007, M = 50007, K = 17, NK = N * K, MK = 2100007;
-int n, m, k, s, t, nx[MK], hd[NK], to[MK], w[MK], cnt, dis[NK];
+int n, m, k, s, t, nx[MK], hd[NK], to[MK], w[MK], tot, dis[NK];
 
 inline void add_edge(int u, int v, int w) {
-    nx[++cnt] = hd[u];
-    hd[u] = cnt;
-    ::w[cnt] = w;
-    to[cnt] = v;
+    nx[++tot] = hd[u];
+    hd[u] = tot;
+    ::w[tot] = w;
+    to[tot] = v;
 }
 
 void dijkstra(int src) {
