@@ -51,7 +51,7 @@ namespace SPFA {
     Dijkstra
     唯一真神
     适合任何无负边的情况 ⚠️
-    朴素实现的复杂度为   O(m + n^2)，适合稠密图
+    朴素实现的复杂度为 O(m + n^2)，适合稠密图
     使用优先队列（堆）优化后为 O(m log m)，适合稀疏图
 */
 namespace Dijkstra {
