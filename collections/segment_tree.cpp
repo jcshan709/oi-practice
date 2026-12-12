@@ -79,4 +79,3 @@ int query(int cr, int l, int r, int ll, int rr) {
 int query_single(int cr, int l, int r, int idx) {
     return query(cr, l, r, idx, idx);
 }
-
